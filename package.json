@@ -1,0 +1,19 @@
+{
+  "name": "jatbackend",
+  "version": "1.0.0",
+  "description": "Starting my backend journey (a basic app to deploy)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "jat"
+  ],
+  "author": "Yogesh Choudhary",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1"
+  }
+}
